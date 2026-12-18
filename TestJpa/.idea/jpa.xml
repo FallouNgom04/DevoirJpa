@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JpaBuddyIdeaProjectConfig" migrateDefaultValues="false" reUseTableSchema="true">
+    <option name="migrateDefaultValues" value="false" />
+    <option name="reLastEntityCreationPackage" value="src/main/java/sn/edu/ept/entities" />
+    <option name="reverseEngineeringLastDbConnectionId" value="d5885330-0ee1-4ea2-8aad-698670016348" />
+  </component>
+  <component name="JpaPluginProjectSettings" reUseValidationAnnotation="false" reExcludeTablePrefixes="" reExcludeColumnPrefixes="" reExcludeTableSuffixes="" reExcludeColumnSuffixes="" />
+</project>
